@@ -100,7 +100,9 @@ document.getElementById("skills").append(
   }),
 );
 
-document.getElementById("email").href = `mailto:${PROFILE.email}`;
+const email = document.getElementById("email");
+email.href = `mailto:${PROFILE.email}`;
+email.textContent = PROFILE.email;
 document.getElementById("github").href = PROFILE.github;
 document.getElementById("year").textContent = new Date().getFullYear();
 
