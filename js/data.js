@@ -20,7 +20,13 @@
 
 const PROFILE = {
   email: "jasoninosante26@gmail.com",
-  github: "https://github.com/Lazyier26",
+  // Shown beside the email button, in this order. A link left as null stays hidden.
+  links: [
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/jason-evio-inosante-7936a9356" },
+    { name: "GitHub", url: "https://github.com/Lazyier26" },
+    { name: "Credly", url: null },
+    { name: "Facebook", url: null }, // a professional page, not your personal profile
+  ],
 };
 
 const PROJECTS = [

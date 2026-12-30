@@ -159,6 +159,8 @@ h2 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 800; font-stretch: 75%;
 .contact h2 { max-width: 14ch; font-size: clamp(2.6rem, 7vw, 5.5rem); }
 .contact p { margin-top: 1.4rem; font-size: 1.2rem; max-width: 34rem; }
 .contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin-top: 2rem; }
+.social { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; }
+.social a { display: inline-block; padding: .5rem 0; }
 footer { padding: 1.5rem max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))); color: var(--blush); }
 
 @media (min-width: 821px) and (max-width: 1000px) { .base { max-width: 8.5rem; } }

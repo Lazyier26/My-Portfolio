@@ -105,7 +105,17 @@ document.getElementById("skills").append(
 const email = document.getElementById("email");
 email.href = `mailto:${PROFILE.email}`;
 email.textContent = PROFILE.email;
-document.getElementById("github").href = PROFILE.github;
+document.getElementById("social").append(
+  ...PROFILE.links.filter((item) => item.url).map((item) => {
+    const row = el("li");
+    const link = el("a", "text-link", item.name);
+    link.href = item.url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    row.append(link);
+    return row;
+  }),
+);
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // The badge can be dragged. Let go and it swings back on its strap.
