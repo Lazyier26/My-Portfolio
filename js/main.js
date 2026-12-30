@@ -69,7 +69,9 @@ function buildProject(project) {
     image.height = 858;
     image.loading = "lazy";
     text.append(facts);
-    top.append(image, text);
+    const frameBox = el("div", "frame");
+    frameBox.append(image);
+    top.append(frameBox, text);
   } else {
     article.classList.add("no-image");
     top.append(text, facts);
