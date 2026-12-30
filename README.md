@@ -19,6 +19,7 @@ Open **Source Control** (`Ctrl+Shift+G`), write a short message, select **Commit
 | To change | Edit |
 | --- | --- |
 | Projects, skills, email, GitHub link | `js/data.js` |
+| Certificates and badges page | `js/certificates.js`, with pictures in `assets/certificates/` |
 | Intro, About and Contact text | `index.html` |
 | Scroll and entrance effects | `js/motion.js`, and the Motion block at the end of `css/style.css` |
 | Colors | the `:root` block at the top of `css/style.css` |
