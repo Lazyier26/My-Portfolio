@@ -5,7 +5,7 @@ Jason Inosante's portfolio. Plain HTML, CSS and JavaScript: no build step, no de
 ## Open it in VS Code
 
 1. Install [Git](https://git-scm.com/downloads) and [VS Code](https://code.visualstudio.com/).
-2. In VS Code, press `Ctrl+Shift+P`, run **Git: Clone**, and paste `https://github.com/Lazyier26/portfolio.git`.
+2. In VS Code, press `Ctrl+Shift+P`, run **Git: Clone**, and paste `https://github.com/Lazyier26/My-Portfolio.git`.
 3. Sign in to GitHub when asked, choose a folder, then select **Open**.
 4. Install the recommended **Live Server** extension when VS Code offers it.
 5. Right-click `index.html` and choose **Open with Live Server**. The page reloads when you save.
