@@ -54,14 +54,28 @@ const BADGES = [
     link: null,
     show: true,
   },
-  // Xcel Hub sent you these by email. Hidden because they may have come from testing your workflows.
-  { title: "Data Analysis Badge", issuer: "Xcel Hub Training Services", date: "November 2026", summary: "", link: null, show: false },
+  {
+    title: "Data Analysis Badge",
+    issuer: "Xcel Hub Training Services",
+    date: "November 2026",
+    summary: "A digital badge for data analysis, awarded by Xcel Hub.",
+    link: null, // Open the badge email, press "View Badge", and paste that page's address here.
+    show: true,
+  },
+  // Hidden: sent in the same minute as a test of the USC webinar workflow.
   { title: "Data Management Badge", issuer: "Xcel Hub Training Services", date: "December 2026", summary: "", link: null, show: false },
 ];
 
-const GROUPS = ["Internship", "AI and technology", "Design and data", "Career and community"];
+const GROUPS = ["Xcel Hub training", "Internship", "AI and technology", "Design and data", "Career and community"];
 
 const CERTIFICATES = [
+  { group: "Xcel Hub training", title: "Microsoft Excel and Google Sheets Data Analytics Training", issuer: "GAL220 Business Support Services (Xcel Hub)", date: "April 2026", image: "xcel-hub-data-analytics.webp",
+    summary: "A 3-day, 24-hour training in person with a Microsoft Certified Trainer. It covered data management and analysis, dashboard automation, formula syntax, and solving formula problems with AI." },
+  { group: "Xcel Hub training", title: "Basic Google Looker Studio Dashboarding and Data Visualization", issuer: "GAL220 Business Support Services (Xcel Hub)", date: "February 2026", image: "xcel-hub-looker-studio.webp",
+    summary: "A 4-hour virtual training on building dashboards and charts in Looker Studio." },
+  { group: "Xcel Hub training", title: "Stop Fixing Formulas. Fix Your Data.", issuer: "Xcel Hub Training Services", date: "October 2026", image: null,
+    summary: "Certificate of participation for a 2-hour live webinar on organizing spreadsheet data properly." },
+
   { group: "Internship", title: "300-hour internship", issuer: "Unified Internship Program (UIP) Inc.", date: "October 2025", image: "uip-internship.webp",
     summary: "Certificate of completion for 300 hours of internship through UIP, placed at Melham Construction Corporation." },
 
