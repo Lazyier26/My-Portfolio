@@ -21,7 +21,7 @@ Open **Source Control** (`Ctrl+Shift+G`), write a short message, select **Commit
 | Projects, skills, email, GitHub link | `js/data.js` |
 | Intro, About and Contact text | `index.html` |
 | Colors | the `:root` block at the top of `css/style.css` |
-| Your photo | `assets/jason.webp` (transparent background) |
+| Your photo | `assets/jason-hero.webp` (opening screen) and `assets/jason.webp` (ID badge), both with a transparent background |
 | Project screenshots | `assets/projects/` (16:10, about 1400 px wide) |
 
 To add a project, copy one block in `js/data.js` and change its values. Set `show: false` to hide one.
