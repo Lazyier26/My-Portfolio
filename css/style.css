@@ -69,11 +69,11 @@ h2 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 800; font-stretch: 75%;
 .nav-name { font-weight: 700; }
 .nav ul { display: flex; gap: clamp(1rem, 3vw, 2.25rem); }
 
-.stage { position: relative; height: clamp(34rem, calc(100svh - 4.6rem), 54rem); }
+.stage { position: relative; --name: min(29.5vw, 62svh); height: clamp(32rem, calc(100svh - 4.6rem), max(32rem, min(54rem, 78vw))); }
 .giant {
   position: absolute; inset: 1vh 0 auto; z-index: 1;
   text-align: center;
-  font-size: min(29.5vw, 62svh);
+  font-size: var(--name);
   font-weight: 850;
   font-stretch: 62%;
   line-height: .84;
@@ -84,7 +84,8 @@ h2 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 800; font-stretch: 75%;
 .portrait {
   position: absolute; z-index: 2; bottom: 0; left: 50%;
   transform: translateX(-50%);
-  height: min(80%, 50vw); width: auto; max-width: none;
+  /* Fills the space under the name, so the head only touches the bottom of the letters. */
+  height: min(calc(100% - 1vh - var(--name) * .67), 60vw); width: auto; max-width: none;
 }
 .intro { position: absolute; z-index: 3; left: var(--gutter); bottom: clamp(2rem, 7vh, 4.5rem); width: min(18rem, 22vw); }
 .intro p { font-size: clamp(1.1rem, 1.6vw, 1.4rem); line-height: 1.4; margin-bottom: 1.4rem; }
@@ -162,8 +163,8 @@ footer { padding: 1.5rem max(var(--gutter), calc((100vw - var(--max)) / 2 + var(
 
 @media (max-width: 820px) {
   .stage { height: auto; display: flex; flex-direction: column; }
-  .giant { position: static; font-size: 30vw; }
-  .portrait { position: relative; left: auto; transform: none; align-self: center; height: auto; width: min(108vw, 34rem); max-width: none; margin-top: -7vw; }
+  .giant { position: static; font-size: min(30vw, 48svh); }
+  .portrait { position: relative; left: auto; transform: none; align-self: center; height: auto; width: min(70vw, 24rem, 68svh); margin-top: max(-4.5vw, -7.5svh); }
   .intro { position: static; width: auto; background: var(--maroon-deep); padding: 1.75rem var(--gutter) .5rem; }
   .base { position: static; text-align: left; background: var(--maroon-deep); padding: 1.25rem var(--gutter) 2rem; }
   .project-top, .project.no-image .project-top, .about { grid-template-columns: minmax(0, 1fr); }
